@@ -14,7 +14,7 @@ The [engineering walkthrough](https://github.com/kateb7566/Nafis-ai-showcase#how
 
 ### Service automation · Client project
 
-I designed and deployed a Python backend that accepts orders through webhooks, queues work in Redis and communicates progress over WebSockets. The service coordinated work across regions and exposed an API for resellers.
+I designed and deployed a Python backend that accepts orders through webhooks, queues work in Redis and communicates progress over WebSockets. The design had to account for regional deployment constraints and a reseller API.
 
 ### Data pipelines · Engineering projects
 
